@@ -1,0 +1,38 @@
+Age
+DistanceFromHome
+Education
+EnvironmentSatisfaction
+JobInvolvement
+JobLevel
+JobSatisfaction
+MonthlyIncome
+NumCompaniesWorked
+RelationshipSatisfaction
+StockOptionLevel
+TotalWorkingYears
+TrainingTimesLastYear
+WorkLifeBalance
+YearsAtCompany
+YearsInCurrentRole
+YearsSinceLastPromotion
+YearsWithCurrManager
+BusinessTravel_Non-Travel
+BusinessTravel_Travel_Frequently
+Department_Human Resources
+Department_Sales
+EducationField_Human Resources
+EducationField_Marketing
+EducationField_Other
+EducationField_Technical Degree
+Gender_Female
+Gender_Male
+JobRole_Healthcare Representative
+JobRole_Human Resources
+JobRole_Laboratory Technician
+JobRole_Research Director
+JobRole_Sales Executive
+JobRole_Sales Representative
+MaritalStatus_Divorced
+MaritalStatus_Single
+OverTime_No
+OverTime_Yes

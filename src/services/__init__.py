@@ -1,0 +1,4 @@
+from .BaseService import BaseTrainService as BaseTrainService,BaseServiceConfig as BaseServiceConfig,BaseTestService as BaseTestService
+from .LogisticRegressionService import LogisticRegressionTrainService as LogisticRegressionTrainService
+from .LogisticRegressionService import LogisticRegressionTestService as LogisticRegressionTestService
+from .LogisticRegressionService import LogisticRegressionConfig as LogisticRegressionConfig
